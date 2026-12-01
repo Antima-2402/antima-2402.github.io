@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antima Tiwari | MCA Graduate & Aspiring IT Professional</title>
+  <meta name="description" content="Portfolio of Antima Tiwari — MCA Graduate (2025), AWS Certified, Aspiring Software Developer & Software Tester." />
+  <meta name="theme-color" content="#05050b" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress & Ambient Background -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="bg-ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar-wrap" id="navbar">
+    <nav class="navbar glass" aria-label="Primary Navigation">
+      <a href="#home" class="brand" aria-label="Antima Tiwari Home">
+        <span class="brand-badge">AT</span>
+        <span class="brand-name">Antima<span class="accent-dot">.</span></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="mobile-only-cta">
+          <a href="#resume" class="btn btn-primary btn-sm">Download Resume</a>
+        </li>
+      </ul>
+
+      <a href="#resume" class="btn btn-primary btn-sm desktop-cta">Resume</a>
+
+      <button class="hamburger" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HERO / HOME -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Open to Software Developer &amp; Testing Opportunities
+          </div>
+
+          <h1 class="hero-heading">
+            Hi, I'm <span class="gradient-text">Antima Tiwari</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            MCA Graduate and Aspiring IT Professional
+            <span class="typed-wrapper">
+              <span id="typedText"></span><span class="cursor">|</span>
+            </span>
+          </p>
+
+          <p class="hero-summary">
+            AWS Certified MCA graduate (2025) with strong foundations in Python, SQL, Web Development,
+            AI/ML, and Software Testing. Passionate about building reliable applications and ensuring
+            high software quality.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#resume" class="btn btn-glass">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="social-row">
+            <a href="#" data-link="linkedin" target="_blank" rel="noopener noreferrer" class="social-btn glass" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3V9.75zM9.75 9.75h3.83v1.54h.06c.53-1 1.84-2.07 3.79-2.07 4.05 0 4.8 2.67 4.8 6.14V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg>
+            </a>
+            <a href="#" data-link="github" target="_blank" rel="noopener noreferrer" class="social-btn glass" aria-label="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>
+            </a>
+            <a href="#" data-link="email" class="social-btn glass" aria-label="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <div class="profile-inner glass">
+              <!-- Add your photo at assets/profile.jpg -->
+              <img src="assets/profile.jpg" alt="Antima Tiwari" id="profileImage" />
+              <div class="profile-placeholder" id="profileFallback" aria-hidden="true">
+                <span>AT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-1 glass">🐍 Python &amp; AI/ML</div>
+          <div class="floating-badge badge-2 glass">☁️ AWS Certified</div>
+          <div class="floating-badge badge-3 glass">🧪 Software Testing</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2>Focused on clean code, quality, and <span class="gradient-text">continuous growth</span></h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-card glass reveal">
+            <p>
+              I am <strong>Antima Tiwari</strong>, a Master of Computer Applications (MCA) graduate (2025) from
+              <strong>Marwari College, Ranchi</strong>, having previously completed my Bachelor of Computer Applications (BCA)
+              from <strong>Ranchi Women's College</strong>.
+            </p>
+            <p>
+              As an AWS Certified aspiring <strong>Software Developer</strong> and <strong>Software Tester</strong>,
+              I enjoy turning practical ideas into functional web and AI-driven applications while ensuring they perform
+              reliably through structured testing.
+            </p>
+            <p>
+              My core areas of interest include Python, SQL, Web Development, AI/ML, and Software Testing. I am eager
+              to join a collaborative engineering team where I can contribute meaningfully and keep learning modern technologies.
+            </p>
+          </div>
+
+          <div class="about-sidebar">
+            <div class="meta-card glass reveal">
+              <h3>Profile Snapshot</h3>
+              <ul class="snapshot-list">
+                <li><span>Qualification</span><strong>MCA (2025)</strong></li>
+                <li><span>Certification</span><strong>AWS Cloud Practitioner</strong></li>
+                <li><span>Target Roles</span><strong>Developer / Tester</strong></li>
+                <li><span>Location</span><strong>Ranchi, Jharkhand</strong></li>
+              </ul>
+            </div>
+
+            <div class="meta-card glass reveal">
+              <h3>Core Focus</h3>
+              <div class="pill-group">
+                <span class="pill">Python</span>
+                <span class="pill">SQL</span>
+                <span class="pill">Web Development</span>
+                <span class="pill">AI / ML</span>
+                <span class="pill">Software Testing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2>Technical <span class="gradient-text">Toolkit</span></h2>
+          <p>Languages, databases, cloud fundamentals, and testing concepts I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">🐍</div>
+            <h3>Python</h3>
+            <p>Core programming, scripting, data handling, and building AI/ML solutions.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">🗄️</div>
+            <h3>SQL</h3>
+            <p>Writing structured queries, joins, filtering, and relational data operations.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">🌐</div>
+            <h3>HTML</h3>
+            <p>Clean, semantic markup structured for accessibility and modern web standards.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">🎨</div>
+            <h3>CSS</h3>
+            <p>Responsive layouts with Flexbox, Grid, modern animations, and glassmorphism UI.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">🧪</div>
+            <h3>Software Testing</h3>
+            <p>SDLC/STLC fundamentals, test case design, defect tracking, and quality validation.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">📊</div>
+            <h3>DBMS</h3>
+            <p>Relational database design, normalization, keys, and data integrity principles.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">☁️</div>
+            <h3>AWS</h3>
+            <p>Cloud computing concepts, core AWS services, security, and deployment basics.</p>
+          </article>
+
+          <article class="skill-card glass reveal tilt-card">
+            <div class="skill-icon">🤖</div>
+            <h3>AI / ML</h3>
+            <p>Foundational machine learning workflows and applied AI integration with Python.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Projects</span>
+          <h2>Featured <span class="gradient-text">Work</span></h2>
+          <p>Academic and personal projects demonstrating practical development and AI problem-solving.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass reveal tilt-card">
+            <div class="project-banner banner-1">
+              <span>🩺</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">AI Health Advisor</span>
+              <h3>CUREYA</h3>
+              <p>
+                An AI-powered health advisor application designed to provide intelligent, accessible
+                health-related guidance and insights using machine learning.
+              </p>
+              <div class="pill-group">
+                <span class="pill">Python</span>
+                <span class="pill">AI / ML</span>
+              </div>
+              <a href="#" data-link="github" target="_blank" rel="noopener noreferrer" class="project-cta">
+                View on GitHub <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal tilt-card">
+            <div class="project-banner banner-2">
+              <span>📄</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">AI Career Tool</span>
+              <h3>AI Resume Analyzer</h3>
+              <p>
+                An intelligent resume analysis tool that evaluates resume content and helps candidates
+                review key skills and profile alignment effectively.
+              </p>
+              <div class="pill-group">
+                <span class="pill">Python</span>
+                <span class="pill">AI / ML</span>
+              </div>
+              <a href="#" data-link="github" target="_blank" rel="noopener noreferrer" class="project-cta">
+                View on GitHub <span>→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card glass reveal tilt-card">
+            <div class="project-banner banner-3">
+              <span>🎨</span>
+            </div>
+            <div class="project-content">
+              <span class="project-category">Frontend Web Development</span>
+              <h3>Art and Craft Website</h3>
+              <p>
+                A responsive showcase website built to display handmade art and craft collections with a clean
+                layout and smooth user browsing experience.
+              </p>
+              <div class="pill-group">
+                <span class="pill">HTML</span>
+                <span class="pill">CSS</span>
+                <span class="pill">Web Development</span>
+              </div>
+              <a href="#" data-link="github" target="_blank" rel="noopener noreferrer" class="project-cta">
+                View on GitHub <span>→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CERTIFICATIONS -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Certifications</span>
+          <h2>Verified <span class="gradient-text">Credentials</span></h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card glass reveal">
+            <div class="cert-badge">☁️</div>
+            <h3>AWS Cloud Practitioner</h3>
+            <p>Validated foundational understanding of AWS Cloud architecture, core services, security, and cloud concepts.</p>
+          </article>
+
+          <article class="cert-card glass reveal">
+            <div class="cert-badge">📈</div>
+            <h3>Google Data Analytics</h3>
+            <p>Trained in data cleaning, analysis, visualization, and structured SQL-based analytical workflows.</p>
+          </article>
+
+          <article class="cert-card glass reveal">
+            <div class="cert-badge">🧠</div>
+            <h3>Machine Learning with Python</h3>
+            <p>Hands-on grounding in supervised/unsupervised learning concepts and model building in Python.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Education</span>
+          <h2>Academic <span class="gradient-text">Timeline</span></h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-box glass">
+              <span class="year-badge">2025</span>
+              <h3>Master of Computer Applications (MCA)</h3>
+              <p>Marwari College, Ranchi</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <span class="timeline-node"></span>
+            <div class="timeline-box glass">
+              <span class="year-badge">Undergraduate</span>
+              <h3>Bachelor of Computer Applications (BCA)</h3>
+              <p>Ranchi Women's College</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2>Let's <span class="gradient-text">Connect</span></h2>
+          <p>Looking for a dedicated MCA fresher in Software Development or Testing? Reach out anytime.</p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-links">
+            <a href="#" data-link="email" class="contact-tile glass reveal">
+              <div class="tile-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+              </div>
+              <div>
+                <small>Email</small>
+                <strong data-text="email">antima.tiwari@example.com</strong>
+              </div>
+            </a>
+
+            <a href="#" data-link="linkedin" target="_blank" rel="noopener noreferrer" class="contact-tile glass reveal">
+              <div class="tile-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9.75h4V21H3V9.75zM9.75 9.75h3.83v1.54h.06c.53-1 1.84-2.07 3.79-2.07 4.05 0 4.8 2.67 4.8 6.14V21h-4v-4.9c0-1.17-.02-2.67-1.63-2.67-1.63 0-1.88 1.27-1.88 2.58V21h-4V9.75z"/></svg>
+              </div>
+              <div>
+                <small>LinkedIn</small>
+                <strong>Connect on LinkedIn</strong>
+              </div>
+            </a>
+
+            <a href="#" data-link="github" target="_blank" rel="noopener noreferrer" class="contact-tile glass reveal">
+              <div class="tile-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>
+              </div>
+              <div>
+                <small>GitHub</small>
+                <strong>Explore My Repositories</strong>
+              </div>
+            </a>
+          </div>
+
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="input-group">
+              <input type="text" id="senderName" placeholder=" " required />
+              <label for="senderName">Your Name</label>
+              <span class="field-error" id="nameError"></span>
+            </div>
+
+            <div class="input-group">
+              <input type="email" id="senderEmail" placeholder=" " required />
+              <label for="senderEmail">Your Email</label>
+              <span class="field-error" id="emailError"></span>
+            </div>
+
+            <div class="input-group">
+              <textarea id="senderMessage" rows="4" placeholder=" " required></textarea>
+              <label for="senderMessage">Your Message</label>
+              <span class="field-error" id="messageError"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. RESUME DOWNLOAD -->
+    <section class="section" id="resume">
+      <div class="container">
+        <div class="resume-banner glass reveal">
+          <div>
+            <span class="section-tag">Resume</span>
+            <h2>Ready to review my <span class="gradient-text">full profile</span>?</h2>
+            <p>Download my updated resume covering my MCA education, technical skills, projects, and AWS certification.</p>
+          </div>
+          <a href="assets/Antima_Tiwari_Resume.pdf" download class="btn btn-primary btn-lg" id="downloadResumeBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>© <span id="currentYear"></span> Antima Tiwari. Crafted with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-nav">
+        <a href="#" data-link="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#" data-link="github" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#home">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top glass" id="backToTop" aria-label="Scroll to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div class="toast glass" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
